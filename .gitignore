@@ -1,0 +1,4 @@
+*.o
+ratazana
+compile_commands.json
+.cache
